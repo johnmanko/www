@@ -39,6 +39,14 @@ export const CREDLY_BADGES = [
 
 export const PORTFOLIO = [
   {
+    title: 'Steamboat',
+    description: 'Steamboat is an Android messaging app. It\'s goal is style and simplicity.',
+    url: 'https://github.com/johnmanko/steamboat',
+    code_url: 'https://github.com/johnmanko/steamboat',
+    image: '/images/portfolio/steamboat.webp',
+    tags: ['android', 'messaging', 'kotlin']
+  },
+  {
     title: 'Notary',
     description: 'Notary is a VSCode Extension for viewing and validating JWT tokens.  JWKS key registration from URL ("/.well-known/openid-configuration"), JWKS JSON, and manual PEM entry (JWKS reconstruction).  Direct support for RSA, EC, Oct, OKP, and custom key types.',
     url: 'https://github.com/johnmanko/notary-vscode',
